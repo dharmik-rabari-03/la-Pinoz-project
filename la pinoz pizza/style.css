@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.img{
+    width: 160px;
+}
+.navbar{
+    background-color: #006630;
+}
+.box{
+    background-color: #f1f0f5;
+}
